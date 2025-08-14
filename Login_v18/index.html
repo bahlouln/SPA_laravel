@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <title>Login Form</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="css/main.css">
+</head>
+<body style="background-color: #666666;">
+    <div class="limiter">
+        <div class="container-login100">
+            <div class="wrap-login100">
+
+                <!-- Ajouter l'image du logo ici -->
+                <div class="logo-container" style="text-align: center; margin-bottom: 20px;">
+                    <img src="/import/images/logohotel.png" alt="Logo" style="max-width: 600px;">
+
+
+                </div>
+
+                <form id="login-form" class="login100-form validate-form">
+                    <span class="login100-form-title p-b-43">
+                        Connectez-vous pour continuer
+                    </span>
+                    
+                  <!-- Nom -->
+                  <div class="wrap-input100 validate-input" data-validate="Un nom valide est requis">
+                      <label for="nom" class="label-input100">Nom</label>
+                      <input class="input100" type="text" name="Nom" id="nom" placeholder="Entrez votre nom">
+                      <span class="focus-input100"></span>
+                  </div>
+
+                  <!-- Prénom -->
+                  <div class="wrap-input100 validate-input" data-validate="Un prénom valide est requis">
+                      <label for="prenom" class="label-input100">Prénom</label>
+                      <input class="input100" type="text" name="Prenom" id="prenom" placeholder="Entrez votre prénom">
+                      <span class="focus-input100"></span>
+                  </div>
+
+                  <!-- Email -->
+                  <div class="wrap-input100 validate-input" data-validate="Un email valide est requis : ex@abc.xyz">
+                      <label for="email" class="label-input100">Email</label>
+                      <input class="input100" type="text" name="email" id="email" placeholder="Entrez votre email">
+                      <span class="focus-input100"></span>
+                  </div>
+
+                  <!-- Mot de passe -->
+                  <div class="wrap-input100 validate-input" data-validate="Le mot de passe est requis">
+                      <label for="password" class="label-input100">Mot de passe</label>
+                      <input class="input100" type="password" name="password" id="password" placeholder="Entrez votre mot de passe">
+                      <span class="focus-input100"></span>
+                  </div>
+
+                  <!-- Bouton de connexion -->
+                  <div class="container-login100-form-btn">
+                      <button type="submit" class="login100-form-btn">
+                          Se connecter
+                      </button>
+                  </div>
+
+                </form>
+
+                <div class="login100-more" style="background-image: url('images/spaaaaa.png');"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="vendor/jquery/jquery-3.2.1.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // JavaScript pour récupérer les valeurs du formulaire
+        $('#login-form').on('submit', function(event) {
+            event.preventDefault();
+
+            // Récupérer les valeurs des champs
+            const email = $('#email').val().trim();
+            const password = $('#password').val().trim();
+
+            // Afficher les valeurs dans la console
+            console.log("Adresse email :", email);
+            console.log("Mot de passe :", password);
+
+            // Exemple de valeurs par défaut pour le test
+            const defaultEmail = "exemple@abc.com";
+            const defaultPassword = "123456";
+
+            // Vérifier si les valeurs correspondent aux valeurs par défaut
+            if (email === defaultEmail && password === defaultPassword) {
+                alert("Connexion réussie !");
+            } else {
+                alert("Email ou mot de passe incorrect.");
+            }
+        });
+    </script>
+</body>
+</html>
